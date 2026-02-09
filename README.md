@@ -84,10 +84,10 @@ Professional website for a local window cleaning service featuring service showc
 
 ---
 
-### 🚜 Moore's Mobile Farm Booking System
-Custom booking calendar system for managing mobile farm event bookings with automated customer management and scheduling.
+### 🚜 [Moore's Mobile Farm](https://mooresmobilefarm.co.uk)
+Complete website for a mobile farm experience featuring integrated custom booking system, service showcase, event information, and automated customer management.
 
-**Tech:** Next.js, TypeScript, Calendar Integration, Automated Notifications
+**Tech:** Next.js, TypeScript, Custom Booking System, Calendar Integration, Automated Notifications
 
 ---
 
