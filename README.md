@@ -125,11 +125,11 @@ At Caspera, I focus on:
 
 <div align="center">
   
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=blue-green&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jeff-caspera&show_icons=true&theme=blue-green&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=blue-green&hide_border=true&langs_count=8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jeff-caspera&layout=compact&theme=blue-green&hide_border=true&langs_count=8)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=yourusername&theme=blue-green&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=jeff-caspera&theme=blue-green&hide_border=true)
 
 </div>
 
@@ -183,6 +183,6 @@ At Caspera, I focus on:
 
 **Web Design for Tradespeople & Non-Profits** | Chatteris, England
 
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=2563eb&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=jeff-caspera&color=2563eb&style=for-the-badge)
 
 </div>
