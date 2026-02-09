@@ -155,17 +155,16 @@ At Caspera, I focus on:
 
 ## 🌟 Testimonials
 
-> *"Professional service, great communication, and a fantastic website that's brought in new customers."*  
-> — Local Tradesperson
+> *"Working with Caspera has been a game-changer for our business. The new website not only looks professional but has significantly increased our online bookings. Jeff really listened to the brief, offered valuable suggestions to improve the site, and delivered exactly what we needed. The team was responsive, professional, and a pleasure to work with. I highly recommend their services to any tradesperson looking to improve their online presence."*  
+> — David - Nene Window Cleaning
 
-> *"Jeff understood exactly what we needed for our charity and delivered a website that exceeded our expectations."*  
-> — Non-Profit Organisation
-
+> *"TBC"*  
+> — Moore's Mobile Farm
 ---
 
 ## 💭 Beyond Work
 
-- 🎮 Gaming enthusiast (World of Warcraft, retro emulation)
+- 🎮 Gaming enthusiast (World of Warcraft, retro emulation and FPS Shooters)
 - 📸 Photography and creative image work
 - 🏠 Self-hosting enthusiast with home media centre
 - 🖥️ System administration and infrastructure management
