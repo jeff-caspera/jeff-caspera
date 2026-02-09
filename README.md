@@ -124,10 +124,6 @@ At Caspera, I focus on:
 ## 📈 GitHub Stats
 
 <div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jeff-caspera&show_icons=true&theme=blue-green&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jeff-caspera&layout=compact&theme=blue-green&hide_border=true&langs_count=8)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=jeff-caspera&theme=blue-green&hide_border=true)
 
